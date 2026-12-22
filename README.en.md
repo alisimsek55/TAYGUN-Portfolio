@@ -3,7 +3,9 @@
 **A fixed-wing UAV. Our capstone and TEKNOFEST team project.** · [Türkçe](README.md)
 
 <!-- film -->
-<a href="https://cdn.jsdelivr.net/gh/alisimsek55/TAYGUN-Portfolio@main/media/taygun-film-1080p.mp4"><img src="media/poster.jpg" width="100%" alt="Watch the TAYGUN film in 1080p"></a>
+
+https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
+
 <!-- /film -->
 
 <sub>79 seconds, 1080p, with sound. A Blender render of the CAD model, not flight footage. 501 parts, one aircraft.</sub>

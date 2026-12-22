@@ -3,7 +3,9 @@
 **Sabit kanatlı İHA. Bitirme ve TEKNOFEST ekip projemiz.** · [English](README.en.md)
 
 <!-- film -->
-<a href="https://cdn.jsdelivr.net/gh/alisimsek55/TAYGUN-Portfolio@main/media/taygun-film-1080p.mp4"><img src="media/poster.jpg" width="100%" alt="TAYGUN filmini 1080p izle"></a>
+
+https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
+
 <!-- /film -->
 
 <sub>79 saniye, 1080p, sesli. CAD modelinin Blender render'ı, uçuş görüntüsü değil. 501 parça, tek uçak.</sub>
