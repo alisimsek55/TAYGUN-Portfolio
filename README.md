@@ -1,14 +1,31 @@
-# TAYGUN | Proje portföyü
+# TAYGUN
 
-Üniversitede ekip olarak yürüttüğümüz TAYGUN projesinde İHA uçuş simülasyonu ve yazılım entegrasyonu tarafında çalışıyorum. Bu depo, projedeki sorumluluğumu ve telemetri inceleme yaklaşımını paylaşmak için hazırlandı.
+**Sabit kanatlı İHA. Bitirme ve TEKNOFEST ekip projemiz.** · [English](README.en.md)
+
+<!-- film -->
+<a href="media/taygun-film-1080p.mp4"><img src="media/poster.jpg" width="100%" alt="TAYGUN filmini 1080p izle"></a>
+<!-- /film -->
+
+<sub>79 saniye, 1080p, sesli. CAD modelinin Blender render'ı, uçuş görüntüsü değil. 501 parça, tek uçak.</sub>
 
 ## Projedeki görevim
 
-- PX4, Gazebo ve QGroundControl ile simülasyon ve telemetri entegrasyonu.
-- Sanal kamera görüntülerinden hedef takibi yapan algoritmanın geliştirilmesi ve simülasyonda çalışmasının doğrulanması.
-- Kalkış, eve dönüş ve belirlenen noktaya iniş senaryolarının simülasyon ortamında test edilmesi.
+Uçuş simülasyonu ve yazılım entegrasyonu tarafında çalışıyorum.
 
-TAYGUN bir ekip projesi. Uçak tasarımı ve özel algılama modeli ekipte ayrı çalışmalar olarak ilerliyor. Burada anlatılan sonuçlar simülasyon kapsamındadır.
+- **PX4'te hata bulup bildirdim:** v1.18.0'da Mission'dan Offboard'a geçen sabit kanatlı uçak yanlış rotaya giriyordu. Nedenini üç SITL loguyla gösterdim ([rapor](https://github.com/PX4/PX4-Autopilot/issues/30130)); düzeltme [PX4 ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271).
+- **800'den fazla Python testi** uçuş yazılımına her push'ta GitHub Actions'ta çalışıyor.
+- **PX4, Gazebo ve QGroundControl** entegrasyonu; kalkış, eve dönüş ve belirlenen noktaya iniş senaryolarının simülasyonda testi.
+- **Görüntü işleme:** sanal kamera görüntüsünde Python ve OpenCV ile hedef algılama ve takip denemeleri.
+
+<table>
+  <tr>
+    <td width="33%"><img src="media/flight-controller.webp" alt="Cube Orange+"></td>
+    <td width="33%"><img src="media/airframe.webp" alt="Gövde halkaları"></td>
+    <td width="33%"><img src="media/motor.webp" alt="Fırçasız motor"></td>
+  </tr>
+</table>
+
+TAYGUN bir ekip projesi; uçak tasarımı ve özel algılama modeli ekipte ayrı çalışmalar olarak ilerliyor. Buradaki sonuçlar simülasyona aittir.
 
 ## Bu depodaki örnek
 
@@ -49,6 +66,7 @@ Süre, son zaman ile ilk zamanın farkıdır. Bir örneğin modu bir sonraki ör
 
 | Dosya | İçerik |
 | --- | --- |
+| `media/` | TAYGUN filmi ve kısa klipler |
 | `telemetry_summary.py` | Dosya okuma, doğrulama ve özetleme |
 | `tests/test_telemetry_summary.py` | Hesaplama, hatalı girdi ve komut satırı testleri |
 | `examples/` | Sentetik kayıt ve beklenen çıktı |
