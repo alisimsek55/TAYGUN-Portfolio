@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 I work on flight simulation and software integration.
 
-- **Found and reported a PX4 bug:** in v1.18.0, a fixed-wing aircraft switched from Mission to Offboard followed the wrong path. I showed the cause with three SITL logs ([report](https://github.com/PX4/PX4-Autopilot/issues/30130)), and the fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271).
+- **Found and reported a PX4 bug:** in v1.18.0, a fixed-wing aircraft switched from Mission to Offboard followed the wrong path. I showed the cause with three SITL logs ([report](https://github.com/PX4/PX4-Autopilot/issues/30130)), and another contributor's fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271).
 - **800+ Python tests** run in GitHub Actions on every push to the flight software.
 - **PX4, Gazebo and QGroundControl** integration, with takeoff, return-to-launch and landing at a set point tested in simulation.
 - **Computer vision:** target detection and tracking experiments on the simulated camera feed with Python and OpenCV.

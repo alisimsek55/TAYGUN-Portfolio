@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 Uçuş simülasyonu ve yazılım entegrasyonu tarafında çalışıyorum.
 
-- **PX4'te hata bulup bildirdim:** v1.18.0'da Mission'dan Offboard'a geçen sabit kanatlı uçak yanlış rotaya giriyordu. Nedenini üç SITL loguyla gösterdim ([rapor](https://github.com/PX4/PX4-Autopilot/issues/30130)); düzeltme [PX4 ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271).
+- **PX4'te hata bulup bildirdim:** v1.18.0'da Mission'dan Offboard'a geçen sabit kanatlı uçak yanlış rotaya giriyordu. Nedenini üç SITL loguyla gösterdim ([rapor](https://github.com/PX4/PX4-Autopilot/issues/30130)); başka bir katkıcının düzeltmesi [PX4 ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271).
 - **800'den fazla Python testi** uçuş yazılımına her push'ta GitHub Actions'ta çalışıyor.
 - **PX4, Gazebo ve QGroundControl** entegrasyonu; kalkış, eve dönüş ve belirlenen noktaya iniş senaryolarının simülasyonda testi.
 - **Görüntü işleme:** sanal kamera görüntüsünde Python ve OpenCV ile hedef algılama ve takip denemeleri.
